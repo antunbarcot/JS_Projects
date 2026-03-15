@@ -1,0 +1,109 @@
+/* body{
+  font-family: Verdana; 
+  font-size: 2em;
+} */
+/* #countLabel{
+  display: block;
+  text-align: center;
+  font-size: 10em;
+  font-family: Helvetica;
+}
+#btnContainer{
+  text-align: center;
+}
+.buttons{
+  padding: 10px 20px;
+  font-size: 1.5em;
+  color: white;
+  background-color: hsl(214, 100%, 74%);
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+.buttons:hover{
+  background-color: hsl(214, 100%, 56%);
+} */
+
+/* body{
+  font-family: Verdana;
+  text-align: center;
+}
+#myButton{
+  font-size: 3em;
+  padding: 5px 25px;
+  border-radius: 5px;
+}
+.myLabels{
+  font-size: 3em;
+} */
+
+/* body{
+  font-family: "Verdana";
+  font-size: 2em;
+}
+#mySubmit{
+  font-size: 1em;
+} */
+
+/* #myBox{
+  background-color: lightgreen;
+  width: 300px;
+  height: 300px;
+  font-size: 4.5rem;
+  font-weight:bold;
+  display: flex;
+  align-items: center;
+}
+#myButton{
+  font-size: 3rem;
+} */
+ 
+/* body{
+  margin: 0;
+}
+#myBox{
+  background-color: lightblue;
+  width: 200px;
+  height: 200px;
+  font-size: 7.5rem;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+} */
+/* #myButton{
+  font-size: 2rem;
+} */
+/* .myButtons{
+  font-size: 4rem;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  background-color: #6a6ae4;
+  color:white;
+} */
+/* #myH1{
+  font-size:5rem;
+
+} */
+.myButtons{
+  font-size: 4rem;
+  margin: 10px;
+  border:none;
+  border-radius: 5px;
+  padding: 10px 15px;
+}
+.enabled{
+  background-color: blue;
+  color:white;
+}
+.hover{
+  box-shadow: 0 0 10px black;
+  font-weight: bold;
+}
+.disabled{
+  background-color: hsl(0, 0%, 60%);
+  color: hsl(0, 0%, 80%);
+}
+
